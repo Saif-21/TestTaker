@@ -1,0 +1,8 @@
+# Backend
+/server/node_modules
+/server/.env
+
+# Frontend
+/testtaker/node_modules
+/testtaker/build
+/testtaker/.env
